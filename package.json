@@ -1,0 +1,11 @@
+{
+  "name": "df-root-workspaces-link-probe",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "dependencies": {
+    "@dataform/core": "3.0.59",
+    "df-root-ws-child": "file:packages/ws-child",
+    "df-root-ws-gitmain": "file:packages/ws-gitmain"
+  }
+}
